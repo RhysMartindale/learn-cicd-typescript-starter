@@ -1,4 +1,4 @@
-![code coverage](https://github.com/RhysMartindale/learn-cicd-typescript-starter/actions/workflows/ci/badge.svg)
+![code coverage](https://github.com/RhysMartindale/learn-cicd-typescript-starter/actions/workflows/ci.yml/badge.svg)
 
 # learn-cicd-typescript-starter (Notely)
 
